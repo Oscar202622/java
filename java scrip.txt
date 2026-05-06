@@ -1,0 +1,163 @@
+// 1. Declarar una variable nombre y mostrarla en consola
+var nombre = "OSCAR";
+console.log("Mi nombre es: " + nombre);
+
+// 2. Declarar dos variables a y b y mostrar su suma
+var a = 10;
+var b = 5;
+console.log("La suma de a y b es: " + (a + b));
+
+// 3. Declarar una variable edad e imprimir un mensaje con ella
+var edad = 26;
+console.log("Mi edad es: " + edad + " años");
+
+// 4. Convertir un número a cadena usando .toString()
+var numero = 123;
+var texto = numero.toString();
+console.log("El número convertido a texto es: " + texto);
+console.log("El tipo de dato ahora es: " + typeof texto);
+
+// 5. Declarar una constante PI y mostrar su valor
+const PI = 3.1416;
+console.log("El valor de PI es: " + PI);
+
+// 6. Calcular el área de un rectángulo
+var base = 8;
+var altura = 4;
+var area = base * altura;
+console.log("El área del rectángulo es: " + area);
+
+// 7. Calcular el residuo de una división usando %
+var residuo = 10 % 3;
+console.log("El residuo de dividir 10 entre 3 es: " + residuo);
+
+// 8. Incrementar una variable con ++
+var contador = 1;
+contador++;
+console.log("El contador incrementado es: " + contador);
+
+// 9. Comparar dos números usando operadores >, <, ==
+var x = 20;
+var y = 15;
+console.log("¿x es mayor que y?: " + (x > y));
+console.log("¿x es menor que y?: " + (x < y));
+console.log("¿x es igual que y?: " + (x == y));
+
+// 10. Evaluar si un número es mayor que 10
+var numeroMayor = 12;
+
+if (numeroMayor > 10) {
+  console.log("El número " + numeroMayor + " es mayor que 10");
+} else {
+  console.log("El número " + numeroMayor + " no es mayor que 10");
+}
+
+// 11. Determinar si un número es par o impar
+var numeroParImpar = 7;
+
+if (numeroParImpar % 2 == 0) {
+  console.log("El número " + numeroParImpar + " es par");
+} else {
+  console.log("El número " + numeroParImpar + " es impar");
+}
+
+// 12. Verificar si una persona es mayor de edad
+var edadPersona = 26;
+
+if (edadPersona >= 18) {
+  console.log("La persona tiene " + edadPersona + " años y es mayor de edad");
+} else {
+  console.log("La persona tiene " + edadPersona + " años y es menor de edad");
+}
+
+// 13. Comparar dos números usando if...else
+var num1 = 30;
+var num2 = 45;
+
+if (num1 > num2) {
+  console.log("El primer número, " + num1 + ", es mayor que " + num2);
+} else {
+  console.log("El segundo número, " + num2 + ", es mayor o igual que " + num1);
+}
+
+// 14. Clasificar una nota de 0 a 20 como aprobado o desaprobado
+var nota = 14;
+
+if (nota >= 11) {
+  console.log("La nota es " + nota + ": Aprobado");
+} else {
+  console.log("La nota es " + nota + ": Desaprobado");
+}
+
+// 15. Usar switch para mostrar el día de la semana
+var dia = 3;
+
+switch (dia) {
+  case 1:
+    console.log("El día número " + dia + " es Lunes");
+    break;
+  case 2:
+    console.log("El día número " + dia + " es Martes");
+    break;
+  case 3:
+    console.log("El día número " + dia + " es Miércoles");
+    break;
+  case 4:
+    console.log("El día número " + dia + " es Jueves");
+    break;
+  case 5:
+    console.log("El día número " + dia + " es Viernes");
+    break;
+  case 6:
+    console.log("El día número " + dia + " es Sábado");
+    break;
+  case 7:
+    console.log("El día número " + dia + " es Domingo");
+    break;
+  default:
+    console.log("El número ingresado no corresponde a un día válido");
+}
+
+// 16. Imprimir números del 1 al 10 con for
+console.log("Números del 1 al 10:");
+
+for (var i = 1; i <= 10; i++) {
+  console.log("Número: " + i);
+}
+
+// 17. Sumar los números del 1 al 100
+var suma = 0;
+
+for (var i = 1; i <= 100; i++) {
+  suma = suma + i;
+}
+
+console.log("La suma de los números del 1 al 100 es: " + suma);
+
+// 18. Mostrar la tabla de multiplicar de un número
+var numeroTabla = 5;
+
+console.log("Tabla de multiplicar del " + numeroTabla + ":");
+
+for (var i = 1; i <= 10; i++) {
+  console.log(numeroTabla + " x " + i + " = " + (numeroTabla * i));
+}
+
+// 19. Contar del 10 al 1 usando while
+var contadorWhile = 10;
+
+console.log("Contando del 10 al 1:");
+
+while (contadorWhile >= 1) {
+  console.log("Número: " + contadorWhile);
+  contadorWhile--;
+}
+
+// 20. Recorrer un arreglo e imprimir sus elementos
+var frutas = ["Manzana", "Plátano", "Naranja", "Uva"];
+
+console.log("Lista de frutas:");
+
+for (var i = 0; i < frutas.length; i++) {
+  console.log("Fruta " + (i + 1) + ": " + frutas[i]);
+}
